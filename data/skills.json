@@ -1,0 +1,48 @@
+{
+  "sectionTitle": "Skills & Technologies",
+  "categories": [
+    {
+      "category": "Technical Skills",
+      "icon": "fas fa-code",
+      "color": "#667eea",
+      "skills": [
+        "Agile/Scrum methodologies",
+        "Jira",
+        "Asana",
+        "Trello",
+        "Kanban",
+        "Waterfall method",
+        "Monte Carlo simulation (risk management)",
+        "Quicken software",
+        "Primavera P6",
+        "Power Bi",
+        "Six Sigma",
+        "MS Office suite",
+        "DMAIC",
+        "Ansys Workbench",
+        "HyperMesh",
+        "CATIA",
+        "NX CAD",
+        "CFD (computational fluid dynamics)",
+        "C++",
+        "Python"
+      ]
+    },
+    {
+      "category": "Tools & Frameworks",
+      "icon": "fas fa-tools",
+      "color": "#764ba2",
+      "skills": [
+        "Jira",
+        "Asana",
+        "Trello",
+        "Primavera P6",
+        "Power Bi",
+        "Ansys Workbench",
+        "HyperMesh",
+        "CATIA",
+        "NX CAD"
+      ]
+    }
+  ]
+}

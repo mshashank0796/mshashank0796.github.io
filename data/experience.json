@@ -1,0 +1,65 @@
+{
+  "sectionTitle": "Work Experience",
+  "experiences": [
+    {
+      "title": "Operations & Events Coordinator – Student Role",
+      "company": "UTA, Mavericks Activity Centre",
+      "location": "",
+      "period": "April 2024-May 2025",
+      "type": "Full-time",
+      "color": "#667eea",
+      "icon": "fas fa-briefcase",
+      "description": "Orchestrated planning for 100+ high-volume events semiannually, ensuring on-time operational readiness and compliance.\nStreamlined pre-event setups with detailed planning, driving 30% efficiency gains in preparation and material staging.\nCollaborated with cross-functional teams to resolve complex logistical deviations, resulting in 15% higher guest satisfaction.",
+      "responsibilities": [],
+      "technologies": []
+    },
+    {
+      "title": "Project & Operations Manager",
+      "company": "Heartism (commercial construction company)",
+      "location": "",
+      "period": "November 2019-August 2023",
+      "type": "Full-time",
+      "color": "#764ba2",
+      "icon": "fas fa-briefcase",
+      "description": "Directed and visually planned 25+ concurrent construction engineering projects of upto $550k using Oracle Primavera\nP6 and Zoho, demonstrating expertise in CPM scheduling principles to achieve 92% on-time and under-budget completion.\nFacilitated collaborative planning sessions with project teams and key stakeholders, leveraging detailed sequencing, critical path\nanalysis, and resource leveling which contributed to reducing project phases by an average of 10%, ensuring robust adherence\nto project milestones and expedited project execution.\nManaged preconstruction planning and construction sequences, proactively identifying and mitigating project risks within\nschedules, contributing to a 15% reduction in overall project downtime. Utilized MS Power BI for creating insightful variance\nreports and visual references to highlight project status and potential deviations.\nDeveloped and enforced operational best practices, including utilizing tools like Asana for task management, leading and mentoring\nteams of 24 full-time and 150+ temporary employees to achieve 20% improvement in labor efficiency.",
+      "responsibilities": [],
+      "technologies": []
+    },
+    {
+      "title": "Intern",
+      "company": "RTPCL (Thermal power plant-Raichur, India)",
+      "location": "",
+      "period": "November 2019-December 2019",
+      "type": "Full-time",
+      "color": "#f093fb",
+      "icon": "fas fa-briefcase",
+      "description": "Conducted a comprehensive efficiency analysis of complex power output systems at a 1,720 MW thermal plant, delivering a\ndetailed 20-page report with 5 actionable insights for energy loss and heat inefficiency minimization.",
+      "responsibilities": [],
+      "technologies": []
+    },
+    {
+      "title": "Intern",
+      "company": "ISRO (Indian Space Research Organisation-Bangalore, India)",
+      "location": "",
+      "period": "August 2017-September 2017",
+      "type": "Full-time",
+      "color": "#4facfe",
+      "icon": "fas fa-briefcase",
+      "description": "Monitored real-time satellite tracking and control processes, gaining insights into ISRO's efficient organizational\nstructure and seamless operational flows across its extensive mission portfolio within a very vast organization.",
+      "responsibilities": [],
+      "technologies": []
+    },
+    {
+      "title": "Intern",
+      "company": "Rail Wheel factory (RWF-Bangalore, India)",
+      "location": "",
+      "period": "December 2015-February 2016",
+      "type": "Full-time",
+      "color": "#667eea",
+      "icon": "fas fa-briefcase",
+      "description": "Monitored wheel production across 4 key manufacturing stages and documented QC processes for ~1,200 wheels/week,\nidentifying 3 inventory bottlenecks with improvement suggestions for review.",
+      "responsibilities": [],
+      "technologies": []
+    }
+  ]
+}

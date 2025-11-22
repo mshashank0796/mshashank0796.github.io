@@ -1,0 +1,147 @@
+{
+  "sectionTitle": "Featured Projects",
+  "projects": [
+    {
+      "title": "Water Sustainability in the US",
+      "description": "Conducted in-depth systems analysis of U.S. water resource management and sustainability frameworks, proposing actionable\nsolutions for long-term resource optimization and exploring alignment with global SDGs and SysML implementation.",
+      "color": "#667eea",
+      "icon": "fas fa-project-diagram",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "Reducing Screen Quality Issues Using DMAIC",
+      "description": "Led DMAIC-driven quality enhancement, decreasing TV defect rates from 5% to 1% via root cause analysis.\nImplemented strategic interventions, including robust supplier quality control, advanced automated testing, and continuous\nreal-time monitoring, resulting in sustained defect reduction across 12 pilot production lots (120,000 TVs).\nStandardized quality control procedures and comprehensively updated Standard Operating Procedures (SOPs), directly leading\nto enhanced long-term process stability, significant cost reduction, and improved production efficiency.",
+      "color": "#764ba2",
+      "icon": "fas fa-project-diagram",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "Product Brand Audit on Nike \"Airforce 1\"",
+      "description": "Developed and delivered an in-depth product and brand audit of Nike's \"Airforce 1\",articulating its market positioning and\nstrategic contributions throughout its Product Lifecycle Management (PLM) since its 1982 inception.",
+      "color": "#f093fb",
+      "icon": "fas fa-project-diagram",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "Program Proposal - Budget Assessment, Risk Mitigation, and Monte Carlo Analysis.",
+      "description": "Spearheaded quantitative risk and budget analysis for a manufacturing program proposal, leveraging Monte Carlo simulation\nacross thousands of scenarios to achieve 92% prediction accuracy in project outcomes and value realization.\nStrategically reported on resource allocation, engineered suitable risk mitigation strategies, and optimized end-to-end supply\nchain resilience and accelerated project delivery timelines for enhanced operational efficiency.",
+      "color": "#4facfe",
+      "icon": "fas fa-project-diagram",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "",
+        "demo": ""
+      },
+      "stats": {}
+    },
+    {
+      "title": "financial-risk-management",
+      "description": "Practice repository for exploring advanced features",
+      "color": "#667eea",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Python"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/mshashank0796/financial-risk-management",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Python"
+      }
+    },
+    {
+      "title": "customer-trends-data-analysis-sql-python-powerbi",
+      "description": "Interactive application built for continuous learning",
+      "color": "#764ba2",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/mshashank0796/customer-trends-data-analysis-sql-python-powerbi",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Jupyter Notebook"
+      }
+    },
+    {
+      "title": "monte-carlo-simulation-supply-chain-management",
+      "description": "Personal project for exploring modern development practices",
+      "color": "#f093fb",
+      "icon": "fab fa-github",
+      "technologies": [
+        "Jupyter Notebook"
+      ],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/mshashank0796/monte-carlo-simulation-supply-chain-management",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": "Jupyter Notebook"
+      }
+    },
+    {
+      "title": "dashboards-development-using-tableau-and-powerbi",
+      "description": "Personal project for exploring modern development practices",
+      "color": "#4facfe",
+      "icon": "fab fa-github",
+      "technologies": [],
+      "keyFeatures": [],
+      "projectType": "",
+      "highlight": "",
+      "links": {
+        "github": "https://github.com/mshashank0796/dashboards-development-using-tableau-and-powerbi",
+        "demo": ""
+      },
+      "stats": {
+        "stars": 0,
+        "forks": 0,
+        "language": ""
+      }
+    }
+  ]
+}
